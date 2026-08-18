@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>DayZ Store — Магазин сервера</title>
+  <style>
+    :root { --primary: #2c3e50; --accent: #e74c3c; --bg: #f4f6f9; --text: #333; }
+    body { font-family: Arial, sans-serif; margin: 0; background: var(--bg); color: var(--text); }
+    header { background: var(--primary); color: white; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+    nav a { color: white; text-decoration: none; margin-left: 1.5rem; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+    h1, h2 { margin-bottom: 1rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
+    .card { background: white; border-radius: 8px; padding: 1rem; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    .card img { width: 100%; height: 160px; object-fit: cover; border-radius: 4px; }
+    .price { font-weight: bold; color: var(--accent); font-size: 1.1rem; margin: 0.5rem 0; }
+    button { background: var(--accent); color: white; border: none; padding: 0.6rem 1.2rem; border-radius: 4px; cursor: pointer; }
+    footer { background: #222; color: #aaa; padding: 1.5rem; text-align: center; margin-top: 2rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div><strong>DAYZ STORE</strong></div>
+    <nav>
+      <a href="#">Главная</a>
+      <a href="#catalog">Каталог</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <section>
+      <h1>Магазин привилегий и наборов для сервера DayZ</h1>
+      <p>Покупай наборы, получай бонусы и улучшай игровой опыт на нашем сервере.</p>
+    </section>
+
+    <section id="catalog">
+      <h2>Популярные товары</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="https://via.placeholder.com/300x160" alt="Набор новичка" />
+          <h3>Набор новичка</h3>
+          <p>Стартовый комплект: оружие, броня, припасы.</p>
+          <div class="price">500 ₽</div>
+          <button>Купить</button>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/300x160" alt="VIP-привилегия" />
+          <h3>VIP-привилегия</h3>
+          <p>Ранний доступ, дополнительные слоты, приоритет очереди.</p>
+          <div class="price">1 200 ₽</div>
+          <button>Купить</button>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/300x160" alt="Кейс удачи" />
+          <h3>Кейс удачи</h3>
+          <p>Случайный редкий предмет или валюта на сервере.</p>
+          <div class="price">300 ₽</div>
+          <button>Купить</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>DayZ Store — официальный магазин сервера. Все права защищены.</p>
+  </footer>
+</body>
+</html>
